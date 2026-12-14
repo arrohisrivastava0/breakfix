@@ -1,0 +1,48 @@
+{
+  "phase": "probe",
+  "not_for_eval": true,
+  "source_report": "data/probe_report.json",
+  "reviewed_at": "2026-12-14T13:52:14+00:00",
+  "observations": [
+    {
+      "query_issue": 51085,
+      "target_number": 11113,
+      "classification": "related_not_duplicate",
+      "reviewer": "arrohi",
+      "review_method": "manual, browser",
+      "target_is_issue_not_pr": true,
+      "original_answers_query": "pending",
+      "note": "Related issue, not confirmed duplicate."
+    },
+    {
+      "query_issue": 51085,
+      "target_number": 24314,
+      "classification": "related_not_duplicate",
+      "reviewer": "arrohi",
+      "review_method": "manual, browser",
+      "target_is_issue_not_pr": true,
+      "original_answers_query": "pending",
+      "note": "Related issue, not confirmed duplicate."
+    },
+    {
+      "query_issue": 51215,
+      "target_number": 43547,
+      "classification": "confirmed_duplicate",
+      "reviewer": "arrohi",
+      "review_method": "manual, browser",
+      "target_is_issue_not_pr": true,
+      "original_answers_query": "pending",
+      "note": "Confirmed duplicate via explicit maintainer comment."
+    },
+    {
+      "query_issue": 61245,
+      "target_number": 61245,
+      "classification": "not_a_pair",
+      "reviewer": "arrohi",
+      "review_method": "manual, browser",
+      "target_is_issue_not_pr": true,
+      "original_answers_query": "no",
+      "note": "Self-reference; invalid candidate pair."
+    }
+  ]
+}

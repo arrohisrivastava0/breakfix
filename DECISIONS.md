@@ -23,3 +23,10 @@ CURRENT STAGE: 0
 ### 2026-12-12 — Strict Primary Rate-Limit Reset Handling
 - **What:** Updated `_rate_limit_wait_seconds()` so `X-RateLimit-Remaining: 0` requires a valid `X-RateLimit-Reset` (missing/invalid raises `GitHubAPIError` and saves the error envelope instead of falling back to 60s), and when both `Retry-After` and a valid primary reset apply, sleeps for `max(retry_after, primary_reset_wait)`.
 - **Why:** Prevents premature retries during primary hourly quota exhaustion (including `Retry-After: 0` with `remaining=0`). Secondary rate limits without primary exhaustion retain 60s exponential backoff.
+
+### 2026-12-14 — Stage 0 Manual Candidate Review Criteria
+- **What:** Recorded hand-checked Stage 0 probe candidate-pair observations in `data/manual_candidate_review.json` (`not_for_eval: true`), strictly separate from `evals/`.
+- **Criteria:**
+  - `confirmed_duplicate`: An explicit maintainer duplicate designation, with the underlying reported problem consistent between the issues.
+  - `related_not_duplicate`: Evidence suggests a relationship, but the reports describe distinct or potentially distinct problems.
+  - `not_a_pair`: Invalid candidate, such as a self-reference.
